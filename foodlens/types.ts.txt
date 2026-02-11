@@ -1,0 +1,37 @@
+
+export interface FoodItem {
+  name: string;
+  caloriesPerServing: number;
+  servingSize: string;
+  quantity: number; 
+}
+
+export interface Meal {
+  id: string;
+  timestamp: number;
+  imageUrl: string;
+  items: FoodItem[];
+  totalCalories: number;
+}
+
+export interface Activity {
+  id: string;
+  timestamp: number;
+  description: string;
+  burnedCalories: number;
+  durationMinutes: number;
+  avgSpeed?: number; // km/h
+}
+
+export interface UserProfile {
+  weight: number; // in kg
+  lastSync: number;
+}
+
+export interface DailyStats {
+  date: string;
+  totalConsumed: number;
+  totalBurned: number;
+  meals: Meal[];
+  activities: Activity[];
+}

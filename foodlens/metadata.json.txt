@@ -1,0 +1,9 @@
+
+{
+  "name": "FoodLens AI - Smart Calorie Tracker",
+  "description": "Snap a photo of your meal to instantly identify food and calculate calories. Adjust based on how much you ate to keep your nutrition on track.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
